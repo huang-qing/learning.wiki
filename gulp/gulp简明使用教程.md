@@ -276,4 +276,3 @@ gulp.watch(['dist/**']).on('change', function(file) {
 });
 });
 ~~~
-
