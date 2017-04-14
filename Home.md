@@ -2,10 +2,14 @@
 
 ## 开发工具
 
++ [VSCode-常见错误](./VSCode-常见错误)
 + [VSCode-ESLint简明使用教程](./VSCode-ESLint简明使用教程)
++ [VSCode-ESLint-常见错误](./ESLint-常见错误)
 
 ## 前端软件工程
 
++ [开发环境](./开发环境)
++ [前端目录结构说明](./前端目录结构说明)
 + [静态资源缓存与更新](./静态资源缓存与更新)
 
 
@@ -14,8 +18,12 @@
 + ### gulp
 
     + [gulp简明使用教程](./gulp简明使用教程)
-    + [gulp-connect简明教程](./gulp-less简明使用教程)
-    + [gulp-connect简明教程](./gulp-connect简明教程)
+    + [gulp 常见错误](./gulp-常见错误)
+    + [gulp-gulpfile gulp配置文件拆分](./splitting_a_gulpfile_into_multiple_files)
+    + [gulp-构建插件汇总](./gulp-构建插件)
+    + [gulp 常用插件使用说明](./learn_gulp_plugins)
+        + [gulp-connect简明教程](./gulp-less简明使用教程)
+        + [gulp-less简明使用教程](./gulp-less简明使用教程)
 
 + ### Webpack
 
@@ -46,6 +54,13 @@
 ## SVG
 + [Raphael.js（拉斐尔）](./Raphael.js-拉斐尔)
 
+
+## 浏览器
+
++ ### IE
+    + [IE兼容性](./IE兼容性)
+
++ ### Chrome
 
 ## RESTful
 
