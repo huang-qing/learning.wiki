@@ -36,7 +36,7 @@ URI构建：让URI携带类型信息。
 
 ### 超媒因子（H-Factors）：
 
-![Hypermedia_Factors](https://github.com/huang-qing/asp.net-web-api-demo/raw/master/Figure/Hypermedia_Factors.png) 
+![Hypermedia_Factors](./images/restful/Hypermedia_Factors.png) 
 
 + 链接因子：客户端与服务器之间的具体的链接交换，表示的是客户端推进应用状态的机会。包括导出、嵌入、模板、幂等和非幂等。
 + 控制因子：定制超媒体元数据的详细信息（如HTTP部首），包括读、更新、方法、和链接注释。

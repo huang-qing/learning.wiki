@@ -13,6 +13,11 @@
 
 + [git 简明使用教程](./git简明使用教程)
 
+
+## jQuery
+
++ [jquery 插件简明教程](./jquery 插件简明教程)
+
 ## CSS
 
 + [!important](./!important)
@@ -23,5 +28,13 @@
 ## HTTP
 
 + [浏览器缓存简明教程](./浏览器缓存简明教程)
+
+
+## RESTful
+
++ [RESTful API 设计指南](./RESTful_API_设计指南)
++ [RESTful Web APIs](./RESTful_Web_APIs)
++ [RESTful-Building Hypermedia APIs](./RESTful-Building_Hypermedia_APIs)
+
 
 

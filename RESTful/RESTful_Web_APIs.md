@@ -23,7 +23,7 @@ RESTful Web API 逐渐在竞争实践中占据优势。
 ### SOAP Web 服务架构
 所有的 SOAP 消息发送都使用 HTTP POST 方法，并且所有 SOAP 消息的 URI 都是一样的，这是基于 SOAP 的 Web 服务的基本实践特征。
 
-![SOAP Web 服务架构](https://github.com/huang-qing/asp.net-web-api-demo/raw/master/Figure/SOAP%20Web%20Service%20Architecture.jpg)
+![SOAP Web 服务架构](./images/restful/SOAP%20Web%20Service%20Architecture.jpg)
 
 ----
 
@@ -37,7 +37,7 @@ REST倾向于用更加简单轻量的方法设计和实现,并没有一个明确
 ### Restful Web 服务架构:
 使用 HTTP PUT 增加、修改用户资源，使用 HTTP GET 得到某一具体用户资源，使用 HTTP DELETE 删除用户资源，使用 HTTP GET 得到用户列表资源。
 
-![Restful Web 服务架构](https://github.com/huang-qing/asp.net-web-api-demo/raw/master/Figure/Restful%20Web%20Service%20Architecture.jpg)
+![Restful Web 服务架构](./images/restful/Restful%20Web%20Service%20Architecture.jpg)
 
 ----
 
@@ -45,7 +45,7 @@ REST倾向于用更加简单轻量的方法设计和实现,并没有一个明确
 
 Web有三个核心概念：资源（resource）、URI（Uniform Resource Identifier，统一资源标识符）和表示（representation）
 
-![Restful Web 服务架构](https://github.com/huang-qing/asp.net-web-api-demo/raw/master/Figure/uri-res-rep.png)
+![Restful Web 服务架构](./images/restful/uri-res-rep.png)
 
 
 ## 资源和表述
@@ -62,13 +62,13 @@ Web有三个核心概念：资源（resource）、URI（Uniform Resource Identif
 无状态性：HTTP会话只维持在一次请求过程中，客户端发送请求，服务器进行响应。服务器不关心客户端的状态。
 
 自描述消息：HTML页面不仅仅包含请求的内容，还包含指向其他内容的链接。   
-![Self-Descriptive Messages](https://github.com/huang-qing/asp.net-web-api-demo/raw/master/Figure/Self-Descriptive%20Messages.png)   
+![Self-Descriptive Messages](./images/restful/Self-Descriptive%20Messages.png)   
 
 应用状态：客户端保存着应用状态，通过点击链接或提交表单进行应用状态的转变。   
-![Application State](https://github.com/huang-qing/asp.net-web-api-demo/raw/master/Figure/Application%20State.png)   
+![Application State](./images/restful/Application%20State.png)   
 
 资源状态：服务器保存着资源状态。客户端可以通过HTML表单的方式改变资源状态。  
-![Resource State](https://github.com/huang-qing/asp.net-web-api-demo/raw/master/Figure/Resource%20State.png)  
+![Resource State](./images/restful/Resource%20State.png)  
 
 连通性：当前的网页可以获取相邻的网页。  
 
@@ -83,10 +83,10 @@ Web有三个核心概念：资源（resource）、URI（Uniform Resource Identif
 ## HTTP
 
 Request:   
-![HTTP Request](https://github.com/huang-qing/asp.net-web-api-demo/raw/master/Figure/HTTP_Request.png)    
+![HTTP Request](./images/restful/HTTP_Request.png)    
 
 Response:   
-![HTTP Response](https://github.com/huang-qing/asp.net-web-api-demo/raw/master/Figure/HTTP_Response.png)  
+![HTTP Response](./images/restful/HTTP_Response.png)  
 
 常用的HTTP方法和响应码：     
   1. GET：获取资源的某个表述。响应码：200(OK)成功、300(Moved Permanently)重定向、404(Not Found)、410(Gone)。
