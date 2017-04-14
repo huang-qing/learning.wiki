@@ -36,7 +36,7 @@ git remote add origin https://github.com/huang-qing/github-huangqing.github.io.g
 	merge = refs/heads/master
 ~~~~
 
-fatal: refusing to merge unrelated histories
+`fatal`: refusing to merge unrelated histories
 
 ~~~~
 git pull origin master --allow-unrelated-histories
