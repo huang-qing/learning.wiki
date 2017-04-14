@@ -10,6 +10,117 @@
 + [topology-diagram](https://github.com/huang-qing/topology-diagram)
 
 
+## paper
+
+~~~javascript
+
+    var paper = Raphael(0, 0, 600, 600);
+
+    paper.clear();
+    
+    paper.setSize(width, height);
+
+    paper.setViewBox(viewBoxX, viewBoxY, width, height, false);
+~~~
+
+
+## 画矩形rect
+
+~~~javascript
+
+    TopologyDiagram.prototype.createRect = function (x, y, width, id) {
+        var config = this.config.rect,
+            paper = this.paper.element,
+            rect;
+
+        rect = paper.rect(x, y, width, config.height, config.radius).attr({
+            fill: config.fill['default'],
+            'stroke-width': config['stroke-width'],
+            stroke: config.stroke['default'],
+            r: config.radius
+        });
+
+        $(rect[0]).attr({
+            'data-nodeId': id,
+            'id': id + '-rect'
+        }).addClass('node node-rect');
+
+        return rect;
+    };
+
+~~~
+
+## 图片image
+
+~~~javascript
+
+    TopologyDiagram.prototype.createImage = function (x, y, src, id, index) {
+        var config = this.config.image,
+            paper = this.paper.element,
+            image;
+
+        image = paper.image(src, x, y, config.width, config.height).attr({
+
+        });
+
+        $(image[0]).attr({
+            'data-nodeId': id,
+            'id': id + '-' + index + '-image'
+        }).addClass('node node-image');
+
+        return image;
+    };
+~~
+
+## 文字text
+
+~~~javascript
+
+    TopologyDiagram.prototype.createText = function (x, y, text, id) {
+        var config = this.config.text,
+            maxLength = config.maxLength,
+            paper = this.paper.element,
+            title = text,
+            textElem;
+
+        if (text.length > maxLength) {
+            text = text.slice(0, maxLength) + '...';
+        }
+        // 文字是以开始位置文字的水平中轴线为基线
+        y = y + (config['font-size'] / 2) + 1;
+        textElem = paper.text(x, y, text).attr({
+            'font-size': config['font-size'],
+            'text-anchor': 'start',
+            'title': title,
+            fill: config.fill['default'],
+            id: id + '-text'
+        });
+
+        $(textElem[0]).attr({
+            'data-nodeId': id,
+            'id': id + '-text'
+        }).addClass('node node-text');
+
+        return textElem;
+    };
+    
+~~~
+
+## 置前
+
+~~~javascript
+    element.toFront();
+~~~
+
+## css 文字选中效果
+
+~~~css
+.topology-diagram tspan::selection {
+    background: #f4f4f4;
+}
+~~~
+
+
 ## 画箭头 
 
 `Element.attr(…)`方法的`arrow-end`参数：
