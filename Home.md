@@ -43,6 +43,10 @@
 
 + [jquery 插件简明教程](./jquery插件简明教程)
 
+## HTML5
+
++ [标签语义化](./标签语义化)
+
 ## CSS
 
 + [!important](./!important)
