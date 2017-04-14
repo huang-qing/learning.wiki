@@ -35,6 +35,10 @@
 + [git 简明使用教程](./git简明使用教程)
 
 
+# ECMAScript 6
+
++ [ES6 Promise](./ES6-Promise)
+
 ## jQuery
 
 + [jquery 插件简明教程](./jquery插件简明教程)
@@ -49,6 +53,10 @@
 ## HTTP
 
 + [浏览器缓存简明教程](./浏览器缓存简明教程)
+
+## Ajax
+
++ [ajax文件上传](./ajax文件上传)
 
 
 ## SVG
