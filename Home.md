@@ -35,7 +35,7 @@
 + [git 简明使用教程](./git简明使用教程)
 
 
-# ECMAScript 6
+## ECMAScript 6
 
 + [ES6 Promise](./ES6-Promise)
 

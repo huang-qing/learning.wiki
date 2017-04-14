@@ -14,3 +14,15 @@
 <!--[if IE 9]> 仅IE9可识别 <![endif]-->
 <!--[if (gt IE 9)|!(IE)]><!--> 非IE浏览器或者IE版本大于IE9 <!--<![endif]-->
 ~~~
+
+## [html5shiv](https://github.com/aFarkas/html5shiv)
+
+~~~html
+<!--[if lte IE 9]> 
+    <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+<![endif]-->
+~~~
+
+## [es6-promise](https://github.com/stefanpenner/es6-promise)
+
+Usage in IE<9
