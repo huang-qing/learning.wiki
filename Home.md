@@ -29,7 +29,7 @@
 
 ## jQuery
 
-+ [jquery 插件简明教程](./jquery 插件简明教程)
++ [jquery 插件简明教程](./jquery插件简明教程)
 
 ## CSS
 
